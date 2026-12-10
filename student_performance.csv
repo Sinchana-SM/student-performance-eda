@@ -1,0 +1,121 @@
+Student_ID,Gender,Course,Study_Hours,Attendance,Previous_Score,Assignments_Completed,Final_Score
+S001,Female,Data Science,4.37,90.37,91.13,9,82.88
+S002,Male,Web Development,9.56,94.8,92.01,1,100.0
+S003,Female,Python,7.59,65.9,89.47,1,91.84
+S004,Male,Data Science,6.39,55.5,54.06,5,67.22
+S005,Male,Python,2.4,61.4,31.0,6,47.27
+S006,Male,Python,2.4,,90.34,6,66.19
+S007,Male,Java,1.52,90.9,57.83,3,50.74
+S008,Male,Java,8.8,93.04,92.83,7,91.43
+S009,Male,Data Science,6.41,50.35,92.64,9,71.8
+S010,Female,Java,7.37,75.54,85.45,10,89.35
+S011,Male,,1.19,70.87,49.14,8,38.98
+S012,Male,Java,9.73,61.11,55.03,6,90.81
+S013,Male,Python,8.49,55.99,85.32,8,77.48
+S014,Female,Data Science,2.91,66.88,50.6,5,63.42
+S015,Female,Data Science,2.64,97.15,41.02,8,50.7
+S016,Male,Python,2.65,,66.19,10,63.19
+S017,Female,Data Science,3.74,75.94,90.85,4,70.23
+S018,Male,Data Science,5.72,85.15,75.24,10,84.95
+S019,Male,Java,4.89,68.18,67.05,8,68.98
+S020,Female,Data Science,3.62,98.59,36.32,10,62.58
+S021,Male,,6.51,98.12,69.98,2,79.42
+S022,Female,Python,2.26,62.59,94.35,5,70.19
+S023,Female,Java,3.63,74.86,39.11,9,58.45
+S024,Male,Java,4.3,65.04,63.69,4,62.49
+S025,Male,Web Development,5.1,64.24,87.03,6,69.63
+S026,Female,Python,8.07,,78.15,1,75.3
+S027,Male,Python,2.8,80.48,75.31,9,66.06
+S028,Male,Java,5.63,75.13,75.66,1,72.75
+S029,Male,Data Science,6.33,52.57,53.37,5,56.42
+S030,Female,Java,1.42,63.93,49.08,4,52.38
+S031,Female,,6.47,95.41,82.61,3,76.91
+S032,Male,Web Development,2.53,61.98,82.66,6,59.44
+S033,Female,Java,1.59,57.24,86.36,2,62.44
+S034,Female,Python,9.54,74.47,89.36,3,89.1
+S035,Female,Java,9.69,99.28,63.24,5,88.58
+S036,Female,Data Science,8.28,,62.6,9,88.19
+S037,Female,Java,3.74,83.61,81.89,2,69.89
+S038,Male,Java,1.88,88.08,72.25,10,57.14
+S039,Male,Python,7.16,61.88,75.63,8,79.86
+S040,Male,Python,4.96,86.41,81.73,2,72.46
+S041,Female,Python,2.1,68.39,87.85,5,66.42
+S042,Female,Java,5.46,81.62,51.97,7,68.66
+S043,Male,Data Science,1.31,81.68,54.41,8,53.25
+S044,Female,Web Development,9.18,76.79,36.11,1,74.28
+S045,Male,Web Development,3.33,54.51,67.59,6,62.81
+S046,Male,Python,6.96,,32.34,1,74.68
+S047,Male,Python,3.81,66.04,60.26,2,61.07
+S048,Female,Java,5.68,59.33,65.27,1,70.48
+S049,Female,Web Development,5.92,52.04,48.63,5,68.32
+S050,Male,Python,2.66,79.54,68.4,10,65.16
+S051,Male,Data Science,9.73,83.88,31.98,9,73.51
+S052,Male,Data Science,7.98,50.83,32.43,6,69.88
+S053,Male,Python,9.46,75.6,83.47,1,87.02
+S054,Female,Python,9.05,61.32,53.41,1,76.61
+S055,Female,Web Development,6.38,82.26,38.26,2,61.74
+S056,Male,Web Development,9.3,58.72,63.95,9,84.85
+S057,Male,Java,1.8,84.55,80.05,3,70.4
+S058,Female,Web Development,2.76,69.34,44.03,1,54.52
+S059,Female,Data Science,1.41,96.84,70.49,5,61.59
+S060,Male,Data Science,3.93,56.88,35.55,7,48.64
+S061,Male,Python,4.5,67.05,33.36,6,51.95
+S062,Male,Web Development,3.44,55.67,64.54,1,55.35
+S063,Female,Java,8.46,96.23,65.14,5,73.07
+S064,Female,Data Science,4.21,93.87,71.43,5,69.05
+S065,Female,Data Science,3.53,62.9,77.2,6,65.43
+S066,Male,Java,5.88,83.0,93.43,3,94.12
+S067,Male,Java,2.27,90.86,63.56,5,68.9
+S068,Female,Data Science,8.22,77.76,50.99,7,78.73
+S069,Female,Data Science,1.67,76.48,81.69,5,74.04
+S070,Male,Java,9.88,62.09,47.6,5,85.65
+S071,Female,Data Science,7.95,54.66,58.53,5,64.83
+S072,Female,Python,2.79,94.86,35.1,10,58.77
+S073,Male,Python,1.05,95.02,31.65,10,49.71
+S074,Female,Java,8.34,81.66,92.57,3,89.94
+S075,Male,Web Development,7.36,66.95,84.34,1,76.24
+S076,Male,Java,7.56,67.46,75.24,5,83.87
+S077,Male,Java,7.94,86.3,56.58,9,67.56
+S078,Male,Web Development,1.67,94.86,41.26,1,51.55
+S079,Male,Web Development,4.23,94.35,40.17,3,57.09
+S080,Male,Web Development,2.04,88.99,46.27,4,47.73
+S081,Male,Python,8.77,82.1,65.7,1,89.48
+S082,Female,Data Science,6.61,54.21,76.45,1,76.19
+S083,Male,Python,3.98,58.08,72.91,8,67.28
+S084,Male,Data Science,1.57,94.93,48.2,2,58.3
+S085,Female,Python,3.8,80.32,92.07,8,75.11
+S086,Female,Data Science,3.93,50.46,77.96,7,69.34
+S087,Female,Python,7.57,55.07,66.03,10,80.28
+S088,Male,Web Development,6.74,83.18,69.76,10,80.81
+S089,Female,Java,8.98,50.25,57.27,2,78.95
+S090,Male,Python,5.25,58.04,46.1,6,70.39
+S091,Male,Data Science,2.08,77.44,53.14,6,61.37
+S092,Male,Web Development,7.42,84.59,79.26,3,83.43
+S093,Male,Python,7.85,82.6,30.94,2,63.66
+S094,Female,Python,6.05,61.21,37.54,1,64.86
+S095,Female,Web Development,7.94,85.61,32.99,6,70.68
+S096,Male,Python,5.44,61.86,32.65,5,66.45
+S097,Male,Java,5.7,66.27,85.6,9,82.82
+S098,Male,Python,4.85,87.32,75.74,1,77.78
+S099,Female,Java,1.23,82.48,60.82,7,55.55
+S100,Male,Java,1.97,92.46,36.36,5,46.34
+S101,Male,Web Development,1.28,82.88,61.96,5,55.13
+S102,Female,Python,6.73,78.42,60.78,2,76.61
+S103,Female,Web Development,3.83,54.68,41.26,3,45.76
+S104,Male,Python,5.58,68.39,58.2,7,74.3
+S105,Female,Python,9.17,63.26,55.9,6,89.58
+S106,Female,Data Science,3.24,62.2,70.03,2,53.6
+S107,Male,Python,4.69,98.65,71.28,6,66.21
+S108,Female,Web Development,7.8,69.65,32.94,2,68.34
+S109,Male,Java,3.06,94.6,54.35,2,58.17
+S110,Female,Python,1.69,81.56,70.68,2,61.75
+S111,Male,Data Science,3.61,89.74,62.7,3,64.98
+S112,Male,Web Development,2.45,75.13,85.67,2,62.46
+S113,Male,Python,9.37,78.85,72.82,4,94.17
+S114,Female,Web Development,8.27,74.63,40.59,9,74.44
+S115,Male,Data Science,6.7,59.76,34.59,6,59.93
+S116,Female,Data Science,8.84,86.12,71.76,1,93.93
+S117,Male,Web Development,8.23,64.04,31.72,8,65.06
+S118,Male,Python,2.68,51.22,68.08,7,53.14
+S119,Female,Java,9.03,82.27,91.11,10,94.3
+S120,Male,Data Science,5.85,58.86,67.41,3,72.91
